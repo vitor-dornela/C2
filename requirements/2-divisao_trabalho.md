@@ -1,4 +1,4 @@
-👤 Pessoa 1 — Base do Projeto
+👤 Luis Felipe França Vieira — Base do Projeto
 Passos 1, 3, 4, 5
 
 Monta o notebook base
@@ -7,7 +7,7 @@ Essa é a única parte que todos dependem, então ela faz primeiro e compartilha
 É a menor parte justamente por ser o alicerce
 
 
-👤 Pessoa 2 — EDA completa
+👤 Natalia Pianca Martins — EDA completa
 Passo 6
 
 Trabalha direto no CSV, independente das outras partes
@@ -16,7 +16,7 @@ Escreve as conclusões
 Só encaixa no notebook final no momento de juntar
 
 
-👤 Pessoa 3 — LabelEncoder + Modelo de Classificação (sem salary)
+👤 Emanoel Vitor Ventura Atanazio — LabelEncoder + Modelo de Classificação (sem salary)
 Passos 7, 8, 9
 
 Também pode trabalhar direto no CSV, recriando df_no_salary localmente
@@ -24,7 +24,7 @@ Aplica LabelEncoder, treina o modelo, calcula as métricas
 Comenta os resultados
 
 
-👤 Pessoa 4 — Regressão para prever salários
+👤 Rogeres José Prates da Silva — Regressão para prever salários
 Passos 10, 11, 12
 
 Trabalha direto no CSV, recriando df_no_status localmente
@@ -32,18 +32,19 @@ Aplica LabelEncoder, separa quem tem/não tem salary
 Treina regressão linear e preenche os salários ausentes
 
 
-👤 Pessoa 5 — Classificação com df_original completo
+👤 Alessandro Girondoli Dionizio — Classificação com df_original completo
 Passos 13, 14
 
-Pega o resultado da Pessoa 4 (salários previstos)
+Pega o resultado de Rogeres (salários previstos)
 Copia salary para df_original e retreina o modelo de classificação
 Calcula as métricas novamente
 
 
-👤 Pessoa 6 — Comparação, Referências e Revisão
-Passos 15, 16, 18
+👤 Vitor Dornela Mascarenhas — Comparação, Referências e Revisão
+Passos 2, 15, 16, 18
 
-Compara os resultados das Pessoas 3 e 5
+Pesquisa sobre LabelEncoder
+Compara os resultados de Emanoel e Alessandro
 Escreve a conclusão final
 Junta as referências do grupo
 Revisa e organiza o notebook final
