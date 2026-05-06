@@ -1,0 +1,53 @@
+1 - Baixe o DataSet em Anexo
+
+2 - Pesquise o funcionamento da técnica de codificação de atributos categóricos chamado LabelEncoder
+
+3 - Crie um Notebook na linguagem de sua preferência e carregue o DataSet para um Data Frame chamado df_original
+
+4 - Faça uma cópia do Data Frame com nome de df_no_salary
+
+5 - A partir df_no_salary, remova o atributo salary
+
+6 - Faça uma análise exploratória do conjunto de dados df_original (EDA - Exploratory Data Analysis)
+
+7 - Aplique o LabelEncoder nos atributos categóricos (gender, ssc_b, hsc_b, hsc_s, degree_t, workex, specialisation, status) de df_no_salary
+
+8 - Selecione um dos modelos de classificação aprendidos até agora na disciplina (Naive Bayes ou Regressão Logística) e treine-o com df_no_salary. Seu objetivo é prever a recolocação (status = [Placed/Recolocado, Not Placed/Não Recolocado]) de cada indivíduo.
+
+9 - Comente as avaliações (Recall, Precision, ROC e AUC) obtidas pelo modelo de classificação utilizado. Informe se os resultados são bons ou ruins de acordo com as métricas.
+
+10 - A partir de df_original, crie o Data Frame df_no_status agora removendo a coluna status,  aplicando o LabelEncoder, separe as amostras que não possuem o atributo salary (dados ausentes)
+
+11 - Treine um modelo de regressão linear múltipla e preveja os salários (salary) das amostras que não possuem essa informação em df_no_status
+
+12 - Para as amostras que não possuem o atributo salary preenchidos em df_no_status, inclua o valor previsto pelo modelo de regressão linear múltipla
+
+13 - Agora que você preencheu os dados ausentes do atributo salary de df_no_status, copie o atributos salary de df_no_status para df_original
+
+14 - Treine o modelo de classificação selecionado em 8 agora com df_original, com o mesmo objetivo de prever a recolocação
+
+15 - Compare e comente os resultados obtidos em 9 com os resultados obtidos em 14
+
+16 - Envie o Notebook criado com todos os passos na ordem acima, deixe os comentários no Notebook (Caso esteja utilizando o RStudio, você deverá criar um arquivo em PDF com os comandos utilizados e as saídas obtidas pelos comandos, além de incluir os comentários solicitados)
+
+17 - Não serão aceitos trabalhos idênticos ou cópias
+
+18 - Inclua no final do trabalho os links pesquisados no decorrer da construção do trabalho como referências
+
+19 - Não será necessário apresentar!
+
+20 - Essas atividades avaliativas serão EM GRUPOS DE NO MÁXIMO 6 PESSOAS.
+
+21 - Distribuição da pontuação:
+
+1 a 6 (3,0 pontos): 
+Passos Concluídos (1.0 ponto);
+Análise Exploratória relevante dentro do significado dos dados (1.0 ponto);
+Explicação da análise exploratória com as devidas conclusões (1.0 ponto);
+7 a 15 (5,0 pontos):
+Passos Concluídos (1.0 ponto);
+Codificação dos campos categóricos nos locais indicados (0,5 ponto);
+Criação correta dos modelos com separação correta de teste e treino (1,0 ponto);
+Cálculo e exibição das métricas (Recall, Precision, AUC e ROC) (1,0 ponto);
+Explicação dos resultados obtidos e comparação dos modelos a partir das métricas (1,0 ponto);
+Referências utilizadas (0,5 ponto);

@@ -1,0 +1,20 @@
+# ============================================
+# Trabalho C2 — Fatores Acadêmicos e Empregabilidade
+# Dependências extraídas dos notebooks pt1 a pt5
+# ============================================
+
+# Data manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Jupyter environment
+jupyter>=1.0.0
+ipykernel>=6.25.0
+notebook>=7.0.0
